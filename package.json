@@ -1,0 +1,25 @@
+{
+  "name": "haxball-p2p",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HaxBall P2P: create a room and invite players (phase 1)",
+  "scripts": {
+    "build": "esbuild src/client/main.ts --bundle --format=esm --target=es2020 --sourcemap --outfile=public/app.js",
+    "start": "npm run build && tsx src/server/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "^3.1.3",
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  }
+}
